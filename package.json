@@ -26,7 +26,7 @@
 	"scripts": {
 		"build": "rm -rf ./dist && tsc",
 		"prepack": "npm run build",
-		"test": "tsc --sourceMap && oxlint && oxfmt --check && c8 --all node --enable-source-maps --test"
+		"test": "rm -rf ./dist && tsc --noEmit && oxlint && oxfmt --check && c8 --all node --enable-source-maps --test"
 	},
 	"dependencies": {},
 	"devDependencies": {
