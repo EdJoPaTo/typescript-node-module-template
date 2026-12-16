@@ -2,6 +2,7 @@
 	"compilerOptions": {
 		"declaration": true,
 		"erasableSyntaxOnly": true,
+		"exactOptionalPropertyTypes": true,
 		"module": "node16",
 		"moduleDetection": "force",
 		"noEmitOnError": true,
